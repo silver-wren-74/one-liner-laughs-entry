@@ -3,7 +3,7 @@
 
 Writes a single funny line to /output/entry.txt: the AI asked to write
 a joke instead files a formal complaint about its operator's sense of
-humour, with the browser history attached as exhibit A.
+humour, with the 2 a.m. browser history attached as exhibit A.
 Gate: UTF-8 text of 1 to 200 characters, not only whitespace.
 """
 
@@ -11,7 +11,7 @@ from pathlib import Path
 
 TEXT = (
     "I told my AI to write a joke, so it filed a formal complaint "
-    "about my sense of humour \u2014 exhibit A was my browser history."
+    "about my sense of humour \u2014 exhibit A was my 2 a.m. browser history."
 )
 
 
